@@ -1,16 +1,16 @@
-## Hi there 👋
+> Backend · Bases de datos · Linux
 
-<!--
-**cristian190190/cristian190190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Educación
 
-Here are some ideas to get you started:
+- **Universidad Tecnológica de Chile INACAP** — Temuco, Araucanía
+  - *Ingeniería en Informática* (2023 – 2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+| Área | Stack |
+| :--- | :--- |
+| **Backend** | `PHP` `Laravel` `Python` |
+| **Bases de datos** | `PostgreSQL` `MySQL` |
+| **Infraestructura** | `Linux (Ubuntu Server)` `SSH` `Firewall` `Docker` |
+| **Herramientas** | `Git` `GitHub` |
+```[cite: 3]
