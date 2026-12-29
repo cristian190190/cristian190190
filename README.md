@@ -13,4 +13,3 @@
 | **Bases de datos** | `PostgreSQL` `MySQL` |
 | **Infraestructura** | `Linux (Ubuntu Server)` `SSH` `Firewall` `Docker` |
 | **Herramientas** | `Git` `GitHub` |
-```[cite: 3]
